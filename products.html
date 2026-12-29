@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Products - Sai Krishna Engineering Works</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="site.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -21,250 +22,232 @@
 </head>
 
 <body>
-
-  <!-- HEADER INCLUDE -->
   <div id="header"></div>
 
-
-
-  <!-- ================= FEATURED PRODUCTS (6 CARDS) ================= -->
-  <section class="section products-highlight">
-    <span class="kicker">Product Range</span>
-    <h2>Our Products</h2>
-
-    <div class="product-grid">
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/fusebcomb.jpg');"></div>
-        <p>Fuse Combs</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/esdtester.jpg');"></div>
-        <p>ESD Tester</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/dryingtunnel.jpg');"></div>
-        <p>Drying Tunnels</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/delaytimer.jpg');"></div>
-        <p>Delay Timer</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/feedassembly.JPG');"></div>
-        <p>Feed Assembly</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/ignitortestpanel.jpg');"></div>
-        <p>Ignitor Test Panel</p>
+  <main class="products-page">
+    <section aria-labelledby="products-title">
+      <div class="products-page__intro products-page__panel">
+        <div class="container" data-products-reveal>
+          <span class="products-page__kicker">Product Range</span>
+          <h1 id="products-title">Our Products</h1>
+        </div>
       </div>
 
-    </div>
+      <div class="products-page__showcase">
+        <div class="container">
+          <ul class="products-page__grid">
+            <li data-products-reveal>
+              <figure>
+                <div class="products-page__media">
+                  <img src="images/products/fusebcomb.jpg" alt="" width="3805" height="3948" loading="lazy" decoding="async">
+                </div>
+                <figcaption>Fuse Combs</figcaption>
+              </figure>
+            </li>
+            <li data-products-reveal>
+              <figure>
+                <div class="products-page__media">
+                  <img src="images/products/esdtester.jpg" alt="" width="1099" height="742" loading="lazy" decoding="async">
+                </div>
+                <figcaption>ESD Tester</figcaption>
+              </figure>
+            </li>
+            <li data-products-reveal>
+              <figure>
+                <div class="products-page__media">
+                  <img src="images/products/dryingtunnel.jpg" alt="" width="926" height="1349" loading="lazy" decoding="async">
+                </div>
+                <figcaption>Drying Tunnels</figcaption>
+              </figure>
+            </li>
+            <li data-products-reveal>
+              <figure>
+                <div class="products-page__media">
+                  <img src="images/products/delaytimer.jpg" alt="" width="889" height="731" loading="lazy" decoding="async">
+                </div>
+                <figcaption>Delay Timer</figcaption>
+              </figure>
+            </li>
+            <li data-products-reveal>
+              <figure>
+                <div class="products-page__media">
+                  <img src="images/products/feedassembly.JPG" alt="" width="960" height="1280" loading="lazy" decoding="async">
+                </div>
+                <figcaption>Feed Assembly</figcaption>
+              </figure>
+            </li>
+            <li data-products-reveal>
+              <figure>
+                <div class="products-page__media">
+                  <img src="images/products/ignitortestpanel.jpg" alt="" width="1413" height="986" loading="lazy" decoding="async">
+                </div>
+                <figcaption>Ignitor Test Panel</figcaption>
+              </figure>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-    <div class="products-view-all">
-      <button class="btn" id="showAllProductsBtn">View All Products</button>
-    </div>
-  </section>
+    <details class="products-page__disclosure" open>
+      <summary class="btn products-page__toggle" id="showAllProductsBtn" aria-controls="fullProductSection">View All Products</summary>
+      <section class="products-page__catalogue" id="fullProductSection" aria-labelledby="products-catalogue-title">
+        <div class="container">
+          <h2 id="products-catalogue-title" tabindex="-1">Our Complete Product Range</h2>
+          <div class="products-page__table-frame">
+            <table class="products-page__table" aria-labelledby="products-catalogue-title">
+              <thead>
+                <tr>
+                  <th scope="col">S.No</th>
+                  <th scope="col">Product Name</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1.</td>
+                  <td>Fuse Comb without chemical dipping</td>
+                </tr>
+                <tr>
+                  <td>2.</td>
+                  <td>Crimping units along with Electronics</td>
+                </tr>
+                <tr>
+                  <td>3.</td>
+                  <td>Crimping units for Non-EL</td>
+                </tr>
+                <tr>
+                  <td>4.</td>
+                  <td>Crimping Collets</td>
+                </tr>
+                <tr>
+                  <td>5.</td>
+                  <td>Auto Sorting Machines</td>
+                </tr>
+                <tr>
+                  <td>6.</td>
+                  <td>Dipping Machines</td>
+                </tr>
+                <tr>
+                  <td>7.</td>
+                  <td>Drying Tunnels</td>
+                </tr>
+                <tr>
+                  <td>8.</td>
+                  <td>Dipping Laddles</td>
+                </tr>
+                <tr>
+                  <td>9.</td>
+                  <td>Ovens</td>
+                </tr>
+                <tr>
+                  <td>10.</td>
+                  <td>Soldering Table with Soldering Device</td>
+                </tr>
+                <tr>
+                  <td>11.</td>
+                  <td>Nonnel Tube Filling</td>
+                </tr>
+                <tr>
+                  <td>12.</td>
+                  <td>Series Firing Meter</td>
+                </tr>
+                <tr>
+                  <td>13.</td>
+                  <td>Impulse Meter</td>
+                </tr>
+                <tr>
+                  <td>14.</td>
+                  <td>Ohm Meters</td>
+                </tr>
+                <tr>
+                  <td>15.</td>
+                  <td>VOD Timers</td>
+                </tr>
+                <tr>
+                  <td>16.</td>
+                  <td>Current Timers</td>
+                </tr>
+                <tr>
+                  <td>17.</td>
+                  <td>Delay Timers</td>
+                </tr>
+                <tr>
+                  <td>18.</td>
+                  <td>Delay Timer (Micro Seconds)</td>
+                </tr>
+                <tr>
+                  <td>19.</td>
+                  <td>Multipoint VOD Timer</td>
+                </tr>
+                <tr>
+                  <td>20.</td>
+                  <td>Electric Shock Discharge Tester</td>
+                </tr>
+                <tr>
+                  <td>21.</td>
+                  <td>Nonel Sleeves (Plugs)</td>
+                </tr>
+                <tr>
+                  <td>22.</td>
+                  <td>Detonator Under-Water Tester</td>
+                </tr>
+                <tr>
+                  <td>23.</td>
+                  <td>Detonator Load Tester</td>
+                </tr>
+                <tr>
+                  <td>24.</td>
+                  <td>Detonator Drop Tester</td>
+                </tr>
+                <tr>
+                  <td>25.</td>
+                  <td>All Electronic Testing Equipment</td>
+                </tr>
+                <tr>
+                  <td>26.</td>
+                  <td>Electronic Delay Circuit for E-Det</td>
+                </tr>
+                <tr>
+                  <td>27.</td>
+                  <td>Fall Hammer Test Equipment</td>
+                </tr>
+                <tr>
+                  <td>28.</td>
+                  <td>Torpedo Friction Test Machine</td>
+                </tr>
+                <tr>
+                  <td>29.</td>
+                  <td>Det Shake Test Machine</td>
+                </tr>
+                <tr>
+                  <td>30.</td>
+                  <td>Water Jacketed Ovens</td>
+                </tr>
+                <tr>
+                  <td>31.</td>
+                  <td>Detonator Bend Test Apparatus</td>
+                </tr>
+                <tr>
+                  <td>32.</td>
+                  <td>Detonator Impact Test Apparatus</td>
+                </tr>
+                <tr>
+                  <td>33.</td>
+                  <td>Detonator Jolt Test Apparatus</td>
+                </tr>
+                <tr>
+                  <td>34.</td>
+                  <td>All Electronic &amp; Mechanical Equipment for Electric Detonator Manufacturing</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </details>
+  </main>
 
-  <!-- ================= FULL PRODUCT LIST (INITIALLY HIDDEN) ================= -->
-  <section class="section full-product-list" id="fullProductSection" style="display: none;">
-    <h2>Our Complete Product Range</h2>
-
-    <table class="product-table">
-      <tr>
-        <th>S.No</th>
-        <th>Product Name</th>
-      </tr>
-
-      <tr>
-        <td>1.</td>
-        <td>Fuse Comb without chemical dipping</td>
-      </tr>
-      <tr>
-        <td>2.</td>
-        <td>Crimping units along with Electronics</td>
-      </tr>
-      <tr>
-        <td>3.</td>
-        <td>Crimping units for Non-EL</td>
-      </tr>
-      <tr>
-        <td>4.</td>
-        <td>Crimping Collets</td>
-      </tr>
-      <tr>
-        <td>5.</td>
-        <td>Auto Sorting Machines</td>
-      </tr>
-      <tr>
-        <td>6.</td>
-        <td>Dipping Machines</td>
-      </tr>
-      <tr>
-        <td>7.</td>
-        <td>Drying Tunnels</td>
-      </tr>
-      <tr>
-        <td>8.</td>
-        <td>Dipping Laddles</td>
-      </tr>
-      <tr>
-        <td>9.</td>
-        <td>Ovens</td>
-      </tr>
-      <tr>
-        <td>10.</td>
-        <td>Soldering Table with Soldering Device</td>
-      </tr>
-      <tr>
-        <td>11.</td>
-        <td>Nonnel Tube Filling</td>
-      </tr>
-      <tr>
-        <td>12.</td>
-        <td>Series Firing Meter</td>
-      </tr>
-      <tr>
-        <td>13.</td>
-        <td>Impulse Meter</td>
-      </tr>
-      <tr>
-        <td>14.</td>
-        <td>Ohm Meters</td>
-      </tr>
-      <tr>
-        <td>15.</td>
-        <td>VOD Timers</td>
-      </tr>
-      <tr>
-        <td>16.</td>
-        <td>Current Timers</td>
-      </tr>
-      <tr>
-        <td>17.</td>
-        <td>Delay Timers</td>
-      </tr>
-      <tr>
-        <td>18.</td>
-        <td>Delay Timer (Micro Seconds)</td>
-      </tr>
-      <tr>
-        <td>19.</td>
-        <td>Multipoint VOD Timer</td>
-      </tr>
-      <tr>
-        <td>20.</td>
-        <td>Electric Shock Discharge Tester</td>
-      </tr>
-      <tr>
-        <td>21.</td>
-        <td>Nonel Sleeves (Plugs)</td>
-      </tr>
-      <tr>
-        <td>22.</td>
-        <td>Detonator Under-Water Tester</td>
-      </tr>
-      <tr>
-        <td>23.</td>
-        <td>Detonator Load Tester</td>
-      </tr>
-      <tr>
-        <td>24.</td>
-        <td>Detonator Drop Tester</td>
-      </tr>
-      <tr>
-        <td>25.</td>
-        <td>All Electronic Testing Equipment</td>
-      </tr>
-      <tr>
-        <td>26.</td>
-        <td>Electronic Delay Circuit for E-Det</td>
-      </tr>
-      <tr>
-        <td>27.</td>
-        <td>Fall Hammer Test Equipment</td>
-      </tr>
-      <tr>
-        <td>28.</td>
-        <td>Torpedo Friction Test Machine</td>
-      </tr>
-      <tr>
-        <td>29.</td>
-        <td>Det Shake Test Machine</td>
-      </tr>
-      <tr>
-        <td>30.</td>
-        <td>Water Jacketed Ovens</td>
-      </tr>
-      <tr>
-        <td>31.</td>
-        <td>Detonator Bend Test Apparatus</td>
-      </tr>
-      <tr>
-        <td>32.</td>
-        <td>Detonator Impact Test Apparatus</td>
-      </tr>
-      <tr>
-        <td>33.</td>
-        <td>Detonator Jolt Test Apparatus</td>
-      </tr>
-      <tr>
-        <td>34.</td>
-        <td>All Electronic & Mechanical Equipment for Electric Detonator Manufacturing</td>
-      </tr>
-
-    </table>
-  </section>
-
-  <!-- FOOTER INCLUDE -->
   <div id="footer"></div>
-
-  <!-- INCLUDE SCRIPT -->
-  <script>
-    async function loadComponents() {
-      const header = await fetch("header.html");
-      document.getElementById("header").innerHTML = await header.text();
-
-      const footer = await fetch("footer.html");
-      document.getElementById("footer").innerHTML = await footer.text();
-
-      initNavToggle();
-    }
-
-    function initNavToggle() {
-      const toggle = document.getElementById("navToggle");
-      const nav = document.getElementById("mainNav");
-      if (toggle && nav) {
-        toggle.addEventListener("click", () => {
-          const isOpen = nav.classList.toggle("open");
-          toggle.classList.toggle("open");
-          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-        });
-        nav.querySelectorAll("a").forEach(link => {
-          link.addEventListener("click", () => {
-            nav.classList.remove("open");
-            toggle.classList.remove("open");
-            toggle.setAttribute("aria-expanded", "false");
-          });
-        });
-      }
-    }
-    loadComponents();
-
-    // Show full product list after button click
-    document.addEventListener("DOMContentLoaded", () => {
-      const btn = document.getElementById("showAllProductsBtn");
-      const fullSection = document.getElementById("fullProductSection");
-
-      if (btn && fullSection) {
-        btn.addEventListener("click", () => {
-          fullSection.style.display = "block";
-          btn.style.display = "none";
-          fullSection.scrollIntoView({ behavior: "smooth" });
-        });
-      }
-    });
-  </script>
-
 </body>
 
 </html>

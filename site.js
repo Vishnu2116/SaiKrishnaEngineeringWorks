@@ -114,7 +114,9 @@
   }
 
   function initPageReveals() {
-    const items = document.querySelectorAll(".home [data-home-reveal], .about-page [data-about-reveal]");
+    const items = document.querySelectorAll(
+      ".home [data-home-reveal], .about-page [data-about-reveal], .products-page [data-products-reveal]"
+    );
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     if (!items.length || motion.matches || !("IntersectionObserver" in window)) return;
 
@@ -129,8 +131,28 @@
     items.forEach((item) => observer.observe(item));
   }
 
+  function initProductCatalogue() {
+    const disclosure = document.querySelector(".products-page__disclosure");
+    if (!disclosure) return;
+    const summary = disclosure.querySelector("summary");
+    const heading = disclosure.querySelector("#products-catalogue-title");
+    const motion = matchMedia("(prefers-reduced-motion: reduce)");
+
+    disclosure.open = location.hash === "#fullProductSection" || location.hash === "#products-catalogue-title";
+
+    summary.addEventListener("click", () => {
+      if (disclosure.open) return;
+      requestAnimationFrame(() => {
+        if (!disclosure.open) return;
+        heading.focus({ preventScroll: true });
+        heading.scrollIntoView({ behavior: motion.matches ? "auto" : "smooth", block: "start" });
+      });
+    });
+  }
+
   loadFragment("header", initNavigation);
   loadFragment("footer");
   initHomeCounters();
   initPageReveals();
+  initProductCatalogue();
 })();

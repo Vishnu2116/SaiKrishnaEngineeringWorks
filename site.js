@@ -115,7 +115,7 @@
 
   function initPageReveals() {
     const items = document.querySelectorAll(
-      ".home [data-home-reveal], .about-page [data-about-reveal], .products-page [data-products-reveal]"
+      ".home [data-home-reveal], .about-page [data-about-reveal], .products-page [data-products-reveal], .clients-page [data-clients-reveal]"
     );
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     if (!items.length || motion.matches || !("IntersectionObserver" in window)) return;
@@ -131,14 +131,13 @@
     items.forEach((item) => observer.observe(item));
   }
 
-  function initProductCatalogue() {
-    const disclosure = document.querySelector(".products-page__disclosure");
-    if (!disclosure) return;
+  function initCatalogue(disclosure) {
     const summary = disclosure.querySelector("summary");
-    const heading = disclosure.querySelector("#products-catalogue-title");
+    const section = document.getElementById(summary.getAttribute("aria-controls"));
+    const heading = section.querySelector("h2");
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
 
-    disclosure.open = location.hash === "#fullProductSection" || location.hash === "#products-catalogue-title";
+    disclosure.open = location.hash === `#${section.id}` || location.hash === `#${heading.id}`;
 
     summary.addEventListener("click", () => {
       if (disclosure.open) return;
@@ -154,5 +153,5 @@
   loadFragment("footer");
   initHomeCounters();
   initPageReveals();
-  initProductCatalogue();
+  document.querySelectorAll(".products-page__disclosure, .clients-page__disclosure").forEach(initCatalogue);
 })();

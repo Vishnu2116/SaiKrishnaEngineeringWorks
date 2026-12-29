@@ -22,121 +22,76 @@
 </head>
 
 <body>
-
-  <!-- HEADER INCLUDE -->
   <div id="header"></div>
 
-
-
-  <!-- ================= CLIENT LOGOS ================= -->
-  <section class="section clients-section">
-    <span class="kicker">Who We Serve</span>
-    <h2>Our Major Clients</h2>
-
-    <div class="clients-grid">
-
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/ap.png');"></div>
+  <main class="clients-page">
+    <section aria-labelledby="clients-title">
+      <div class="clients-page__intro clients-page__panel">
+        <div class="container" data-clients-reveal>
+          <span class="clients-page__kicker">Who We Serve</span>
+          <h1 id="clients-title">Our Major Clients</h1>
+        </div>
       </div>
 
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/solar.png');"></div>
+      <div class="clients-page__showcase">
+        <div class="container" data-clients-reveal>
+          <ul class="clients-page__logos">
+            <li><img src="images/clients/ap.png" alt="A.P. Explosives Pvt Ltd" width="290" height="131" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/solar.png" alt="Solar" width="600" height="136" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/gocl.png" alt="GOCL" width="351" height="199" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/cdet.png" alt="CDET Explosive Industries" width="250" height="100" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/sbl.avif" alt="SBL Energy Limited" width="508" height="184" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/ideal.png" alt="Ideal" width="166" height="49" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/salvo.png" alt="Salvo Industries Pvt. Ltd." width="274" height="100" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/supershivshakti.png" alt="Super Shiv Shakti Chemicals" width="336" height="43" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/intrachem.png" alt="Intrachem Explosives" width="500" height="105" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/regenesis.png" alt="Regenesis Industries Pvt. Ltd." width="651" height="100" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/keltech.jpg" alt="Keltech Energies" width="835" height="120" loading="lazy" decoding="async"></li>
+            <li><img src="images/clients/premier.png" alt="Premier Explosives Limited" width="99" height="78" loading="lazy" decoding="async"></li>
+          </ul>
+        </div>
       </div>
-
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/gocl.png');"></div>
-      </div>
-
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/cdet.png');"></div>
-      </div>
-
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/sbl.avif');"></div>
-      </div>
-
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/ideal.png');"></div>
-      </div>
-
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/salvo.png');"></div>
-      </div>
-
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/supershivshakti.png');"></div>
-      </div>
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/intrachem.png');"></div>
-      </div>
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/regenesis.png');"></div>
-      </div>
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/keltech.jpg');"></div>
-      </div>
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/premier.png');"></div>
-      </div>
-
-
-    </div>
-    <div class="clients-view-all">
-      <button class="btn" id="showMoreClientsBtn" style="margin-top: 50px;">View More Clients</button>
-    </div>
-    <section class="section more-clients" id="moreClientsSection" style="display: none;">
-      <h2>Additional Clients</h2>
-
-      <table class="product-table">
-        <tr>
-          <th>S.No</th>
-          <th>Client Name</th>
-        </tr>
-
-        <tr>
-          <td>1.</td>
-          <td>Rajasthan Explosives Ltd</td>
-        </tr>
-        <tr>
-          <td>2.</td>
-          <td>Economic Explosives Ltd</td>
-        </tr>
-        <tr>
-          <td>3.</td>
-          <td>Suniti Engineering Pvt Ltd</td>
-        </tr>
-        <tr>
-          <td>4.</td>
-          <td>Trident Explosives Pvt Ltd</td>
-        </tr>
-      </table>
     </section>
 
+    <details class="clients-page__disclosure" open>
+      <summary class="btn clients-page__toggle" id="showMoreClientsBtn" aria-controls="moreClientsSection">View More Clients</summary>
+      <section class="clients-page__catalogue" id="moreClientsSection" aria-labelledby="clients-catalogue-title">
+        <div class="container">
+          <h2 id="clients-catalogue-title" tabindex="-1">Additional Clients</h2>
+          <div class="clients-page__table-frame">
+            <table class="clients-page__table" aria-labelledby="clients-catalogue-title">
+              <thead>
+                <tr>
+                  <th scope="col">S.No</th>
+                  <th scope="col">Client Name</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>1.</td>
+                  <td>Rajasthan Explosives Ltd</td>
+                </tr>
+                <tr>
+                  <td>2.</td>
+                  <td>Economic Explosives Ltd</td>
+                </tr>
+                <tr>
+                  <td>3.</td>
+                  <td>Suniti Engineering Pvt Ltd</td>
+                </tr>
+                <tr>
+                  <td>4.</td>
+                  <td>Trident Explosives Pvt Ltd</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </div>
+      </section>
+    </details>
+  </main>
 
-
-  </section>
-
-  <!-- FOOTER INCLUDE -->
   <div id="footer"></div>
-
-  <!-- ADDITIONAL CLIENTS -->
-  <script>
-    document.addEventListener("DOMContentLoaded", () => {
-      const btn = document.getElementById("showMoreClientsBtn");
-      const moreSection = document.getElementById("moreClientsSection");
-
-      if (btn && moreSection) {
-        btn.addEventListener("click", () => {
-          moreSection.style.display = "block";
-          btn.style.display = "none";
-          moreSection.scrollIntoView({ behavior: "smooth" });
-        });
-      }
-    });
-
-  </script>
-
-
 </body>
 
 </html>

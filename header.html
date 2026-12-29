@@ -1,18 +1,26 @@
-<header>
-  <a href="index.html" class="logo-link"><img src="/images/main2.jpg" alt="Sai Krishna Engineering Works"
-      class="header-logo"></a>
+<header class="site-header">
+  <div class="container site-header__row">
+    <a href="index.html" class="site-header__brand">
+      <img src="/images/main2.jpg" alt="Sai Krishna Engineering Works" width="2041" height="200">
+    </a>
 
-  <button class="nav-toggle" id="navToggle" aria-label="Toggle menu" aria-expanded="false">
-    <span></span>
-    <span></span>
-    <span></span>
-  </button>
+    <button type="button" class="site-header__toggle" id="navToggle"
+      aria-label="Toggle menu" aria-expanded="false" aria-controls="mainNav">
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+      <span aria-hidden="true"></span>
+    </button>
 
-  <nav id="mainNav">
-    <a href="index.html">Home</a>
-    <a href="about.html">About Us</a>
-    <a href="products.html">Products</a>
-    <a href="clients.html">Clients</a>
-    <a href="contact.html">Contact Us</a>
-  </nav>
+    <nav class="site-nav" id="mainNav" aria-label="Main navigation">
+      <div class="site-nav__panel">
+        <ul class="layout-stack site-nav__links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="products.html">Products</a></li>
+          <li><a href="clients.html">Clients</a></li>
+          <li><a href="contact.html" class="site-nav__contact">Contact Us</a></li>
+        </ul>
+      </div>
+    </nav>
+  </div>
 </header>

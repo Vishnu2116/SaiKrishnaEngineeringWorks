@@ -6,6 +6,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Sai Krishna Engineering Works</title>
   <link rel="stylesheet" href="style.css" />
+  <script src="site.js" defer></script>
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link
@@ -22,225 +23,179 @@
 </head>
 
 <body>
-
-  <!-- HEADER INCLUDE -->
   <div id="header"></div>
 
-  <!-- ================= HERO SECTION ================= -->
-  <section class="hero">
-    <div class="hero-content">
-      <h1>Precision Engineering Since 2000</h1>
-      <p>ISO 9001:2015 Certified Manufacturer of Precision Equipment for the Explosives Industry</p>
-      <a class="btn" href="products.html">Explore Our Products</a>
-    </div>
-  </section>
+  <main class="home">
+    <section class="home-hero" aria-labelledby="home-title">
+      <div class="container home-hero__layout">
+        <div class="home-hero__copy">
+          <h1 id="home-title">Precision Engineering <span>Since 2000</span></h1>
+          <p>ISO 9001:2015 Certified Manufacturer of Precision Equipment for the Explosives Industry</p>
+          <a class="btn" href="products.html">Explore Our Products</a>
+        </div>
+        <div class="home-hero__media" aria-hidden="true">
+          <img src="images/precision-steel-hero.webp" alt="" width="1774" height="887" fetchpriority="high">
+        </div>
+      </div>
+    </section>
 
-  <!-- ================= STATS BAR ================= -->
-  <section class="stats-section">
-    <div class="stat-box">
-      <span class="stat-number" data-target="25" data-suffix="+">0</span>
-      <span class="stat-label">Years of Experience</span>
-    </div>
-    <div class="stat-box">
-      <span class="stat-number" data-target="34" data-suffix="">0</span>
-      <span class="stat-label">Precision Products</span>
-    </div>
-    <div class="stat-box">
-      <span class="stat-number" data-target="16" data-suffix="+">0</span>
-      <span class="stat-label">Trusted Clients</span>
-    </div>
-    <div class="stat-box">
-      <span class="stat-number stat-static">ISO 9001:2015</span>
-      <span class="stat-label">Certified Company</span>
-    </div>
-  </section>
-
-  <!-- ================= ABOUT HIGHLIGHT ================= -->
-  <section class="section about-highlight">
-    <span class="kicker">Who We Are</span>
-    <h2>About Us</h2>
-    <p>
-      For over 25 years, Sai Krishna Engineering Works has specialized in designing and manufacturing
-      precision-engineered equipment, tools, and testing instruments for the explosives and detonator industry.
-    </p>
-    <a class="btn-outline" href="about.html">Learn More</a>
-  </section>
-
-  <!-- ================= PRODUCTS HIGHLIGHT ================= -->
-  <section class="section products-highlight">
-    <span class="kicker">What We Build</span>
-    <h2>Our Products</h2>
-
-    <div class="product-grid">
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/fusebcomb.jpg');"></div>
-        <p>Fuse Combs</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/esdtester.jpg');"></div>
-        <p>ESD Tester</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/dryingtunnel.jpg');"></div>
-        <p>Drying Tunnels</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/delaytimer.jpg');"></div>
-        <p>Delay Timer</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/feedassembly.JPG');"></div>
-        <p>Feed Assembly</p>
-      </div>
-      <div class="product-card">
-        <div class="product-img" style="background-image: url('images/products/ignitortestpanel.jpg');"></div>
-        <p>Ignitor Test Panel</p>
-      </div>
-
+    <div class="home-stats">
+      <dl class="container home-stats__grid">
+        <div>
+          <dt>Years of Experience</dt>
+          <dd><span aria-hidden="true" data-count-to="25" data-count-suffix="+">25+</span><span class="home-visually-hidden">25+</span></dd>
+        </div>
+        <div>
+          <dt>Precision Products</dt>
+          <dd><span aria-hidden="true" data-count-to="34">34</span><span class="home-visually-hidden">34</span></dd>
+        </div>
+        <div>
+          <dt>Trusted Clients</dt>
+          <dd><span aria-hidden="true" data-count-to="16" data-count-suffix="+">16+</span><span class="home-visually-hidden">16+</span></dd>
+        </div>
+        <div>
+          <dt>Certified Company</dt>
+          <dd class="home-stats__iso">ISO 9001:2015</dd>
+        </div>
+      </dl>
     </div>
 
-    <a href="products.html"><button class="btn" id="showAllProductsBtn">View All
-        Products</button></a>
-  </section>
-
-  <!-- ================= ISO SECTION ================= -->
-  <section class="iso-section">
-    <h2>ISO 9001:2015 Certified</h2>
-    <p>Committed to quality, reliability, and engineering excellence.</p>
-  </section>
-
-  <!-- ================= CLIENTS PREVIEW ================= -->
-  <section class="section clients-preview">
-    <span class="kicker">Our Clients</span>
-    <h2 style="margin-bottom: 60px;">Trusted by Leading Explosive Manufacturers</h2>
-
-    <div class="clients-grid" style="margin-bottom: 50px;">
-
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/ap.png');"></div>
+    <section class="home-about home-section" aria-labelledby="home-about-title">
+      <div class="container home-about__layout" data-home-reveal>
+        <div>
+          <span class="home-kicker">Who We Are</span>
+          <h2 id="home-about-title">About Us</h2>
+        </div>
+        <div class="home-about__copy">
+          <p>
+            For over 25 years, Sai Krishna Engineering Works has specialized in designing and manufacturing
+            precision-engineered equipment, tools, and testing instruments for the explosives and detonator industry.
+          </p>
+          <a class="btn-outline" href="about.html">Learn More</a>
+        </div>
       </div>
+    </section>
 
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/solar.png');"></div>
+    <section class="home-products home-section" aria-labelledby="home-products-title">
+      <div class="container">
+        <div class="home-products__heading" data-home-reveal>
+          <div>
+            <span class="home-kicker">What We Build</span>
+            <h2 id="home-products-title">Our Products</h2>
+          </div>
+          <a class="btn-outline" href="products.html">View All Products</a>
+        </div>
+
+        <ul class="home-products__grid">
+          <li data-home-reveal>
+            <figure>
+              <div class="home-product__media">
+                <img src="images/products/fusebcomb.jpg" alt="" width="3805" height="3948" loading="lazy" decoding="async">
+              </div>
+              <figcaption>Fuse Combs</figcaption>
+            </figure>
+          </li>
+          <li data-home-reveal>
+            <figure>
+              <div class="home-product__media">
+                <img src="images/products/esdtester.jpg" alt="" width="1099" height="742" loading="lazy" decoding="async">
+              </div>
+              <figcaption>ESD Tester</figcaption>
+            </figure>
+          </li>
+          <li data-home-reveal>
+            <figure>
+              <div class="home-product__media">
+                <img src="images/products/dryingtunnel.jpg" alt="" width="926" height="1349" loading="lazy" decoding="async">
+              </div>
+              <figcaption>Drying Tunnels</figcaption>
+            </figure>
+          </li>
+          <li data-home-reveal>
+            <figure>
+              <div class="home-product__media">
+                <img src="images/products/delaytimer.jpg" alt="" width="889" height="731" loading="lazy" decoding="async">
+              </div>
+              <figcaption>Delay Timer</figcaption>
+            </figure>
+          </li>
+          <li data-home-reveal>
+            <figure>
+              <div class="home-product__media">
+                <img src="images/products/feedassembly.JPG" alt="" width="960" height="1280" loading="lazy" decoding="async">
+              </div>
+              <figcaption>Feed Assembly</figcaption>
+            </figure>
+          </li>
+          <li data-home-reveal>
+            <figure>
+              <div class="home-product__media">
+                <img src="images/products/ignitortestpanel.jpg" alt="" width="1413" height="986" loading="lazy" decoding="async">
+              </div>
+              <figcaption>Ignitor Test Panel</figcaption>
+            </figure>
+          </li>
+        </ul>
       </div>
+    </section>
 
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/gocl.png');"></div>
+    <section class="home-certification" aria-labelledby="home-certification-title">
+      <div class="container" data-home-reveal>
+        <div class="home-panel home-certification__layout">
+          <h2 id="home-certification-title"><span>ISO 9001:2015</span> Certified</h2>
+          <p>Committed to quality, reliability, and engineering excellence.</p>
+        </div>
       </div>
+    </section>
 
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/cdet.png');"></div>
+    <section class="home-clients home-section" aria-labelledby="home-clients-title">
+      <div class="container home-clients__layout">
+        <div class="home-clients__heading" data-home-reveal>
+          <span class="home-kicker">Our Clients</span>
+          <h2 id="home-clients-title">Trusted by Leading Explosive Manufacturers</h2>
+          <a class="btn-outline" href="clients.html">View All Clients</a>
+        </div>
+        <ul class="home-clients__grid" data-home-reveal>
+          <li><img src="images/clients/ap.png" alt="A.P. Explosives Pvt Ltd" width="290" height="131" loading="lazy" decoding="async"></li>
+          <li><img src="images/clients/solar.png" alt="Solar" width="600" height="136" loading="lazy" decoding="async"></li>
+          <li><img src="images/clients/gocl.png" alt="GOCL" width="351" height="199" loading="lazy" decoding="async"></li>
+          <li><img src="images/clients/cdet.png" alt="CDET Explosive Industries" width="250" height="100" loading="lazy" decoding="async"></li>
+          <li><img src="images/clients/sbl.avif" alt="SBL Energy Limited" width="508" height="184" loading="lazy" decoding="async"></li>
+          <li><img src="images/clients/ideal.png" alt="Ideal" width="166" height="49" loading="lazy" decoding="async"></li>
+          <li><img src="images/clients/salvo.png" alt="Salvo Industries Pvt. Ltd." width="274" height="100" loading="lazy" decoding="async"></li>
+          <li><img src="images/clients/supershivshakti.png" alt="Super Shiv Shakti Chemicals" width="336" height="43" loading="lazy" decoding="async"></li>
+        </ul>
       </div>
+    </section>
 
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/sbl.avif');"></div>
+    <section class="home-contact" aria-labelledby="home-contact-title">
+      <div class="container" data-home-reveal>
+        <div class="home-panel home-contact__layout">
+          <div>
+            <h2 id="home-contact-title">Need Custom Engineering Solutions?</h2>
+            <p>Our team is ready to assist you.</p>
+          </div>
+          <a class="btn" href="contact.html">Contact Us <svg class="home-contact__arrow" aria-hidden="true"
+              focusable="false" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor"
+              stroke-width="1.75" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M4 12h15m-6-6 6 6-6 6"/>
+            </svg></a>
+        </div>
       </div>
+    </section>
 
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/ideal.png');"></div>
+    <section class="home-sister" aria-labelledby="home-sister-title">
+      <div class="container home-sister__layout">
+        <h2 id="home-sister-title">Our Sister Company</h2>
+        <div class="home-sister__brand">
+          <img src="images/sya.jpg" alt="" width="162" height="136" loading="lazy" decoding="async">
+          <p>Syamala Technologies</p>
+        </div>
       </div>
+    </section>
+  </main>
 
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/salvo.png');"></div>
-      </div>
-
-
-      <div class="client-card">
-        <div class="client-logo" style="background-image: url('images/clients/supershivshakti.png');"></div>
-      </div>
-
-    </div>
-
-    <a href="clients.html"><button class="btn" id="showAllProductsBtn">View All
-        Clients</button></a>
-  </section>
-
-  <!-- ================= CONTACT CTA ================= -->
-  <section class="contact-cta">
-    <h2>Need Custom Engineering Solutions?</h2>
-    <p>Our team is ready to assist you.</p>
-    <a href="contact.html"><button class="btn" id="showAllProductsBtn">Contact Us</button></a>
-  </section>
-
-  <!-- ================= SISTER COMPANY ================= -->
-  <section class="sister-company">
-    <h2>Our Sister Company</h2>
-    <div class="sister-box">
-      <div class="sister-logo" style="background-image: url('images/sya.jpg');"></div>
-      <p style="font-size: 25px;">Syamala Technologies</p>
-    </div>
-  </section>
-
-  <!-- FOOTER INCLUDE -->
   <div id="footer"></div>
-
-  <!-- INCLUDE SCRIPT -->
-  <script>
-    async function loadComponents() {
-      const header = await fetch("header.html");
-      document.getElementById("header").innerHTML = await header.text();
-
-      const footer = await fetch("footer.html");
-      document.getElementById("footer").innerHTML = await footer.text();
-
-      initNavToggle();
-    }
-
-    function initNavToggle() {
-      const toggle = document.getElementById("navToggle");
-      const nav = document.getElementById("mainNav");
-      if (toggle && nav) {
-        toggle.addEventListener("click", () => {
-          const isOpen = nav.classList.toggle("open");
-          toggle.classList.toggle("open");
-          toggle.setAttribute("aria-expanded", isOpen ? "true" : "false");
-        });
-        nav.querySelectorAll("a").forEach(link => {
-          link.addEventListener("click", () => {
-            nav.classList.remove("open");
-            toggle.classList.remove("open");
-            toggle.setAttribute("aria-expanded", "false");
-          });
-        });
-      }
-    }
-    loadComponents();
-  </script>
-
-  <!-- STAT COUNTER ANIMATION -->
-  <script>
-    (function () {
-      const counters = document.querySelectorAll(".stat-number[data-target]");
-      if (!counters.length) return;
-
-      const animate = (el) => {
-        const target = parseInt(el.dataset.target, 10);
-        const suffix = el.dataset.suffix || "";
-        const duration = 1200;
-        const start = performance.now();
-
-        function tick(now) {
-          const progress = Math.min((now - start) / duration, 1);
-          const eased = 1 - Math.pow(1 - progress, 3);
-          el.textContent = Math.round(eased * target) + suffix;
-          if (progress < 1) requestAnimationFrame(tick);
-        }
-        requestAnimationFrame(tick);
-      };
-
-      const observer = new IntersectionObserver((entries) => {
-        entries.forEach((entry) => {
-          if (entry.isIntersecting) {
-            animate(entry.target);
-            observer.unobserve(entry.target);
-          }
-        });
-      }, { threshold: 0.4 });
-
-      counters.forEach((c) => observer.observe(c));
-    })();
-  </script>
-
 </body>
 
 </html>

@@ -28,128 +28,102 @@
 
 
 
-  <!-- ================= CONTACT SECTION ================= -->
-  <section class="section contact-section" style="margin-top: 20px;">
-
-    <span class="kicker">Contact</span>
-    <h2>Get in Touch</h2>
-    <p>We’re here to assist you with all engineering and manufacturing requirements.</p>
-
-    <div class="contact-wrapper">
-
-      <!-- FORM -->
-      <div class="contact-card">
-        <form action="https://api.web3forms.com/submit" method="POST">
-
-          <input type="hidden" name="access_key" value="a8e01dc1-02e2-4ee3-b0ec-15d1f0d252f8">
-
-          <div class="form-field">
-            <label>Name</label>
-            <input type="text" name="name" required>
-          </div>
-
-          <div class="form-field">
-            <label>Email</label>
-            <input type="email" name="email" required>
-          </div>
-
-          <div class="form-field">
-            <label>Phone Number</label>
-            <input type="text" name="phone" required>
-          </div>
-
-          <div class="form-field">
-            <label>Message</label>
-            <textarea name="message" required></textarea>
-          </div>
-
-          <button type="submit" class="btn full-btn">Send Message</button>
-
-          <div id="success-message" class="success-msg">✓ Message sent successfully!</div>
-          <div id="error-message" class="error-msg">✗ Something went wrong. Please try again.</div>
-
-        </form>
+  <main class="contact-page">
+    <section aria-labelledby="contact-title">
+      <div class="contact-page__intro contact-page__panel">
+        <div class="container">
+          <span class="contact-page__kicker">Contact</span>
+          <h1 id="contact-title">Get in Touch</h1>
+          <p>We’re here to assist you with all engineering and manufacturing requirements.</p>
+        </div>
       </div>
 
-      <!-- OFFICE DETAILS -->
-      <div class="office-card">
+      <div class="container contact-page__layout">
+        <!-- FORM -->
+        <div class="contact-page__card contact-page__form-card">
+          <form id="contact-form" action="https://api.web3forms.com/submit" method="POST">
 
-        <h3>Our Office</h3>
+            <input type="hidden" name="access_key" value="a8e01dc1-02e2-4ee3-b0ec-15d1f0d252f8">
 
-        <div class="office-detail">
-          <span class="office-label"><svg class="icon" viewBox="0 0 24 24">
-              <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
-              <circle cx="12" cy="10" r="3" />
-            </svg>Address</span>
-          <p>5-5-35/69, Ayyanna Building,<br>Prashanth Nagar, Kukatpally,<br>Hyderabad – 500 072, Telangana, India</p>
+            <div class="contact-page__field">
+              <label for="contact-name">Name</label>
+              <input type="text" id="contact-name" name="name" autocomplete="name" required>
+            </div>
+
+            <div class="contact-page__field">
+              <label for="contact-email">Email</label>
+              <input type="email" id="contact-email" name="email" autocomplete="email" required>
+            </div>
+
+            <div class="contact-page__field">
+              <label for="contact-phone">Phone Number</label>
+              <input type="tel" id="contact-phone" name="phone" autocomplete="tel" required>
+            </div>
+
+            <div class="contact-page__field">
+              <label for="contact-message">Message</label>
+              <textarea id="contact-message" name="message" required></textarea>
+            </div>
+
+            <button type="submit" class="btn contact-page__submit">Send Message</button>
+
+          </form>
+          <div role="status"><p id="success-message" class="contact-page__success" hidden>✓ Message sent successfully!</p></div>
+          <div role="alert"><p id="error-message" class="contact-page__error" hidden>✗ Something went wrong. Please try again.</p></div>
         </div>
 
-        <div class="office-detail">
-          <span class="office-label"><svg class="icon" viewBox="0 0 24 24">
-              <path
-                d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
-            </svg>Office Phone</span>
-          <p>040-23073668</p>
-        </div>
+        <!-- OFFICE DETAILS -->
+        <div class="contact-page__card contact-page__office">
 
-        <div class="office-detail">
-          <span class="office-label"><svg class="icon" viewBox="0 0 24 24">
-              <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
-              <line x1="12" y1="18" x2="12.01" y2="18" />
-            </svg>Mobile</span>
-          <p>+91 9490559192</p>
-        </div>
+          <h2>Our Office</h2>
 
-        <div class="office-detail">
-          <span class="office-label"><svg class="icon" viewBox="0 0 24 24">
-              <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
-              <polyline points="22,6 12,13 2,6" />
-            </svg>Email</span>
-          <p>saifusecomb@hotmail.com</p>
-        </div>
+          <div class="contact-page__detail">
+            <span class="contact-page__label"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                <path d="M21 10c0 7-9 13-9 13s-9-6-9-13a9 9 0 0 1 18 0z" />
+                <circle cx="12" cy="10" r="3" />
+              </svg>Address</span>
+            <p>5-5-35/69, Ayyanna Building,<br>Prashanth Nagar, Kukatpally,<br>Hyderabad – 500 072, Telangana, India</p>
+          </div>
 
-        <div class="contact-map clean-map">
-          <iframe
-            src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d727.2491630334941!2d78.42466342136008!3d17.480018261840414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sin!4v1765446596996!5m2!1sen!2sin"
-            style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          <div class="contact-page__detail">
+            <span class="contact-page__label"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                <path
+                  d="M22 16.92v3a2 2 0 0 1-2.18 2 19.79 19.79 0 0 1-8.63-3.07 19.5 19.5 0 0 1-6-6 19.79 19.79 0 0 1-3.07-8.67A2 2 0 0 1 4.11 2h3a2 2 0 0 1 2 1.72c.13.96.36 1.9.7 2.81a2 2 0 0 1-.45 2.11L8.09 9.91a16 16 0 0 0 6 6l1.27-1.27a2 2 0 0 1 2.11-.45c.91.34 1.85.57 2.81.7A2 2 0 0 1 22 16.92z" />
+              </svg>Office Phone</span>
+            <p><a href="tel:+914023073668">040-23073668</a></p>
+          </div>
+
+          <div class="contact-page__detail">
+            <span class="contact-page__label"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                <rect x="5" y="2" width="14" height="20" rx="2" ry="2" />
+                <line x1="12" y1="18" x2="12.01" y2="18" />
+              </svg>Mobile</span>
+            <p><a href="tel:+919490559192">+91 9490559192</a></p>
+          </div>
+
+          <div class="contact-page__detail">
+            <span class="contact-page__label"><svg aria-hidden="true" class="icon" viewBox="0 0 24 24">
+                <path d="M4 4h16c1.1 0 2 .9 2 2v12c0 1.1-.9 2-2 2H4c-1.1 0-2-.9-2-2V6c0-1.1.9-2 2-2z" />
+                <polyline points="22,6 12,13 2,6" />
+              </svg>Email</span>
+            <p><a href="mailto:saifusecomb@hotmail.com">saifusecomb@hotmail.com</a></p>
+          </div>
+
+          <div class="contact-map contact-page__map">
+            <iframe
+              src="https://www.google.com/maps/embed?pb=!1m14!1m12!1m3!1d727.2491630334941!2d78.42466342136008!3d17.480018261840414!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!5e1!3m2!1sen!2sin!4v1765446596996!5m2!1sen!2sin"
+              title="Our Office" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+          </div>
+
         </div>
 
       </div>
 
-    </div>
-
-  </section>
-
+    </section>
+  </main>
 
   <!-- FOOTER INCLUDE -->
   <div id="footer"></div>
-
-  <!-- FORM RESPONSE HANDLING -->
-  <script>
-    // Web3Forms success / error message handling
-    const form = document.querySelector("form");
-    const successMsg = document.getElementById("success-message");
-    const errorMsg = document.getElementById("error-message");
-
-    form.addEventListener("submit", async (e) => {
-      e.preventDefault();
-
-      const formData = new FormData(form);
-      const response = await fetch("https://api.web3forms.com/submit", {
-        method: "POST",
-        body: formData
-      });
-
-      if (response.ok) {
-        successMsg.style.display = "block";
-        errorMsg.style.display = "none";
-        form.reset();
-      } else {
-        successMsg.style.display = "none";
-        errorMsg.style.display = "block";
-      }
-    });
-  </script>
 
 </body>
 

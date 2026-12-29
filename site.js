@@ -149,9 +149,46 @@
     });
   }
 
+  function initContactForm() {
+    const form = document.getElementById("contact-form");
+    if (!form) return;
+    const button = form.querySelector('button[type="submit"]');
+    const success = document.getElementById("success-message");
+    const error = document.getElementById("error-message");
+
+    form.addEventListener("submit", async (event) => {
+      event.preventDefault();
+      if (button.disabled) return;
+      button.disabled = true;
+      form.setAttribute("aria-busy", "true");
+      success.hidden = true;
+      error.hidden = true;
+
+      try {
+        const response = await fetch(form.action, {
+          method: form.method,
+          headers: { Accept: "application/json" },
+          body: new FormData(form),
+        });
+        if (!response.ok || (await response.json())?.success !== true) {
+          error.hidden = false;
+          return;
+        }
+        form.reset();
+        success.hidden = false;
+      } catch {
+        error.hidden = false;
+      } finally {
+        form.removeAttribute("aria-busy");
+        button.disabled = false;
+      }
+    });
+  }
+
   loadFragment("header", initNavigation);
   loadFragment("footer");
   initHomeCounters();
   initPageReveals();
   document.querySelectorAll(".products-page__disclosure, .clients-page__disclosure").forEach(initCatalogue);
+  initContactForm();
 })();

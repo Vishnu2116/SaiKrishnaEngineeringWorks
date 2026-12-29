@@ -113,8 +113,8 @@
     counters.forEach((counter) => observer.observe(counter));
   }
 
-  function initHomeReveals() {
-    const items = document.querySelectorAll(".home [data-home-reveal]");
+  function initPageReveals() {
+    const items = document.querySelectorAll(".home [data-home-reveal], .about-page [data-about-reveal]");
     const motion = matchMedia("(prefers-reduced-motion: reduce)");
     if (!items.length || motion.matches || !("IntersectionObserver" in window)) return;
 
@@ -132,5 +132,5 @@
   loadFragment("header", initNavigation);
   loadFragment("footer");
   initHomeCounters();
-  initHomeReveals();
+  initPageReveals();
 })();
